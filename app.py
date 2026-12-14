@@ -302,7 +302,7 @@ if choice == "Beranda":
             )
 
     st.write("")
-    st.markdown("**Dosen Pengampu:** Farizi Ilham, M.Kom.")
+    st.markdown("**Dosen Pengampu:** Farizi Ilham,S.Kom.,M.Kom.")
     st.caption("Program Studi Teknik Informatika, Fakultas Ilmu Komputer, Universitas Pamulang")
 
 
